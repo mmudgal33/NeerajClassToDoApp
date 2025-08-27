@@ -1,0 +1,292 @@
+mohit mudgal
+mmudgal33@gmail.com
+8860828435
+linkedin.com/in/mohit-mudgal-a722399a
+mmudgal33/
+javascript, css, react, mongodb
+
+
+
+
+
+
+
+state = {
+
+        step: 1,
+        name: '',
+        email: '',
+        phone: '',
+        linkedin: '',
+        github: '',
+        skills: '',
+
+        exp1_org: '',
+        exp1_pos: '',
+        exp1_desc: '',
+        exp1_dur: '',
+
+        exp2_org: '',
+        exp2_pos: '',
+        exp2_desc: '',
+        exp2_dur: '',
+
+        proj1_title: '',
+        proj1_link: '',
+        proj1_desc: '',
+
+        proj2_title: '',
+        proj2_link: '',
+        proj2_desc: '',
+
+        edu1_school: '',
+        edu1_year: '',
+        edu1_qualification: '',
+        edu1_desc: '',
+
+        edu2_school: '',
+        edu2_year: '',
+        edu2_qualification: '',
+        edu2_desc: '',
+
+        extra_1: '',
+        extra_2: '',
+        extra_3: '',
+        extra_4: '',
+        extra_5: '',
+
+
+        status: 0
+
+    }
+
+
+
+
+class Success extends Component {
+    
+   
+  
+    render() {
+
+    
+    return (
+      <div className="card animated bounceIn">
+        <div className="card-body text-center pt-5 pb-5">
+            <i className="fas fa-check-circle fa-7x text-success"></i>
+            {/* <h2>Hang Tight while your Resume Downloads!</h2> */}
+            <Resume
+name= {},
+        email= {},
+        phone= {},
+        linkedin= {},
+        github= {},
+        skills= {},
+
+        exp1_org= {},
+        exp1_pos= {},
+        exp1_desc= {},
+        exp1_dur= {},
+
+        exp2_org= {},
+        exp2_pos= {},
+        exp2_desc= {},
+        exp2_dur= {},
+
+        proj1_title= {},
+        proj1_link= {},
+        proj1_desc= {},
+
+        proj2_title= {},
+        proj2_link= {},
+        proj2_desc= {},
+
+        edu1_school= {},
+        edu1_year= {},
+        edu1_qualification= {},
+        edu1_desc= {},
+
+        edu2_school= {},
+        edu2_year= {},
+        edu2_qualification= {},
+        edu2_desc= {},
+
+        extra_1= {},
+        extra_2= {},
+        extra_3= {},
+        extra_4= {},
+        extra_5= {},
+/>
+            <br/>
+            
+        </div>  
+        
+      </div>
+    )
+  }
+}
+
+
+continue = e => {
+        e.preventDefault();
+        this.props.nextStep();
+    };
+
+onClick={() => this.props.fooEdit(this.props.todo)}
+const { values, handleChange } = this.props;
+<form onSubmit={this.continue}>
+
+
+
+
+
+
+
+
+class Experience extends Component {
+
+    back = e => {
+        e.preventDefault();
+        this.props.prevStep();
+    };
+
+    continue = e => {
+        e.preventDefault();
+        this.props.nextStep();
+    }
+
+
+
+    render() {
+        const { values, handleChange } = this.props;
+        return (
+            <div className="card animated fadeInLeft">
+                <div className="card-body">
+
+                    <h3 className="card-title">Experience Info</h3>
+                    <hr />
+                </div>
+                <form onSubmit={this.continue}>
+
+
+
+
+
+                    <div className="row col-lg-10 mx-auto">
+                        <div className="col-lg-12 text-left">
+                            <h3><b><i className="fas fa-check-circle mr-1"></i>1</b></h3>
+                        </div>
+
+                        <div className="col-lg-4 text-left">
+                            <label>Institute/Organisation*</label>
+                            <input type="text" name="exp1_org" className="form-control" defaultValue={values.status === 1 ? '' : values.exp1_org} onChange={handleChange} required />
+                        </div>
+                        <div className="col-lg-4 text-left">
+                            <label>Position*</label>
+                            <input type="text" name="exp1_pos" className="form-control" defaultValue={values.status === 1 ? '' : values.exp1_pos} onChange={handleChange} required />
+                        </div>
+                        <div className="col-lg-4 text-left">
+                            <label>Duration*</label>
+                            <input type="text" name="exp1_dur" className="form-control" defaultValue={values.status === 1 ? '' : values.exp1_dur} onChange={handleChange} required />
+                        </div>
+                    </div>
+                    <div className="row col-lg-10 mx-auto">
+                        <div className="col-lg-12 text-left">
+                            <label>Description*</label>
+                            <input type="text" name="exp1_desc" className="form-control" defaultValue={values.status === 1 ? '' : values.exp1_desc} onChange={handleChange} required />
+                        </div>
+                    </div>
+
+                    <br />
+
+
+
+                    <div className="row col-lg-10 mx-auto">
+                        <div className="col-lg-12 text-left">
+                            <h3><b><i className="fas fa-check-circle mr-1"></i>2</b></h3>
+                            <hr />
+                        </div>
+                        <div className="col-lg-4 text-left">
+                            <label>Institute/Organisation*</label>
+                            <input type="text" name="exp2_org" className="form-control" defaultValue={values.status === 1 ? '' : values.exp2_org} onChange={handleChange} required />
+                        </div>
+                        <div className="col-lg-4 text-left">
+                            <label>Position*</label>
+                            <input type="text" name="exp2_pos" className="form-control" defaultValue={values.status === 1 ? '' : values.exp2_pos} onChange={handleChange} required />
+                        </div>
+                        <div className="col-lg-4 text-left">
+                            <label>Duration*</label>
+                            <input type="text" name="exp2_dur" className="form-control" defaultValue={values.status === 1 ? '' : values.exp2_dur} onChange={handleChange} required />
+                        </div>
+                    </div>
+                    <div className="row col-lg-10 mx-auto">
+                        <div className="col-lg-12 text-left">
+                            <label>Description*</label>
+                            <input type="text" name="exp2_desc" className="form-control" defaultValue={values.status === 1 ? '' : values.exp2_desc} onChange={handleChange} required />
+                        </div>
+                    </div>
+                    <br />
+                    <div className="container text-center">
+                        <button type="button" className="btn btn-info" onClick={this.back}><i className="fas fa-angle-left mr-1"></i>Back</button>
+                        <button type="submit" className="btn btn-info">Next<i className="fas fa-angle-right ml-1"></i></button>
+                    </div>
+                    <br />
+                </form>
+            </div>
+        )
+    }
+}
+
+// export default Experience;
+
+
+
+
+
+
+
+
+
+
+
+
+
+ERROR
+Cannot read properties of null (reading 'name')
+TypeError: Cannot read properties of null (reading 'name')
+    at Resume.render (http://localhost:3000/static/js/bundle.js:121:42)
+    at finishClassComponent (http://localhost:3000/static/js/bundle.js:27185:35)
+    at updateClassComponent (http://localhost:3000/static/js/bundle.js:27142:28)
+    at beginWork (http://localhost:3000/static/js/bundle.js:28768:20)
+    at HTMLUnknownElement.callCallback (http://localhost:3000/static/js/bundle.js:13759:18)
+    at Object.invokeGuardedCallbackDev (http://localhost:3000/static/js/bundle.js:13803:20)
+    at invokeGuardedCallback (http://localhost:3000/static/js/bundle.js:13860:35)
+    at beginWork$1 (http://localhost:3000/static/js/bundle.js:33734:11)
+    at performUnitOfWork (http://localhost:3000/static/js/bundle.js:32981:16)
+    at workLoopSync (http://localhost:3000/static/js/bundle.js:32904:9)
+ERROR
+Cannot read properties of null (reading 'name')
+TypeError: Cannot read properties of null (reading 'name')
+    at Resume.render (http://localhost:3000/static/js/bundle.js:121:42)
+    at finishClassComponent (http://localhost:3000/static/js/bundle.js:27185:35)
+    at updateClassComponent (http://localhost:3000/static/js/bundle.js:27142:28)
+    at beginWork (http://localhost:3000/static/js/bundle.js:28768:20)
+    at HTMLUnknownElement.callCallback (http://localhost:3000/static/js/bundle.js:13759:18)
+    at Object.invokeGuardedCallbackDev (http://localhost:3000/static/js/bundle.js:13803:20)
+    at invokeGuardedCallback (http://localhost:3000/static/js/bundle.js:13860:35)
+    at beginWork$1 (http://localhost:3000/static/js/bundle.js:33734:11)
+    at performUnitOfWork (http://localhost:3000/static/js/bundle.js:32981:16)
+    at workLoopSync (http://localhost:3000/static/js/bundle.js:32904:9)
+ERROR
+Cannot read properties of null (reading 'name')
+TypeError: Cannot read properties of null (reading 'name')
+    at Resume.render (http://localhost:3000/static/js/bundle.js:121:42)
+    at finishClassComponent (http://localhost:3000/static/js/bundle.js:27185:35)
+    at updateClassComponent (http://localhost:3000/static/js/bundle.js:27142:28)
+    at beginWork (http://localhost:3000/static/js/bundle.js:28768:20)
+    at beginWork$1 (http://localhost:3000/static/js/bundle.js:33712:18)
+    at performUnitOfWork (http://localhost:3000/static/js/bundle.js:32981:16)
+    at workLoopSync (http://localhost:3000/static/js/bundle.js:32904:9)
+    at renderRootSync (http://localhost:3000/static/js/bundle.js:32877:11)
+    at recoverFromConcurrentError (http://localhost:3000/static/js/bundle.js:32369:24)
+    at performSyncWorkOnRoot (http://localhost:3000/static/js/bundle.js:32578:24)
